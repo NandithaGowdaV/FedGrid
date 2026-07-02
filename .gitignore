@@ -11,3 +11,4 @@ models/*.pkl
 .env
 
 .DS_Store
+.codesight/
